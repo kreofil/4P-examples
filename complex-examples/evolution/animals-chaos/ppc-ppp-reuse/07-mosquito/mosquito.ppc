@@ -101,3 +101,43 @@ void MultimethodMosquitoWorm(Mosquito* m, Worm* w) {
 void MultimethodMosquitoMosquito(Mosquito* m1, Mosquito* m2) {
   printf("Раззвенелись комары\n");
 }
+
+//------------------------------------------------------------------------------
+// Обработчик специализации для отношения  слон - комар
+void Multimethod<AnyAnimal.elephant* a1, AnyAnimal.mosquito* a2>() {
+  MultimethodElephantMosquito(a1->elephant, a2->mosquito);
+}
+// Обработчик специализации для отношения  собака - комар
+void Multimethod<AnyAnimal.dog* a1, AnyAnimal.mosquito* a2>() {
+  MultimethodDogMosquito(a1->dog, a2->mosquito);
+}
+// Обработчик специализации для отношения  пингвин - комар
+void Multimethod<AnyAnimal.penguin* a1, AnyAnimal.mosquito* a2>() {
+  MultimethodPenguinMosquito(a1->penguin, a2->mosquito);
+}
+// Обработчик специализации для отношения  червяк - комар
+void Multimethod<AnyAnimal.worm* a1, AnyAnimal.mosquito* a2>() {
+  MultimethodWormMosquito(a1->worm, a2->mosquito);
+}
+
+// Обработчик специализации для отношения  комар - слон
+void Multimethod<AnyAnimal.mosquito* a1, AnyAnimal.elephant* a2>() {
+  MultimethodMosquitoElephant(a1->mosquito, a2->elephant);
+}
+// Обработчик специализации для отношения  комар - собака
+void Multimethod<AnyAnimal.mosquito* a1, AnyAnimal.dog* a2>() {
+  MultimethodMosquitoDog(a1->mosquito, a2->dog);
+}
+// Обработчик специализации для отношения  комар - пингвин
+void Multimethod<AnyAnimal.mosquito* a1, AnyAnimal.penguin* a2>() {
+  MultimethodMosquitoPenguin(a1->mosquito, a2->penguin);
+}
+// Обработчик специализации для отношения  комар - червяк
+void Multimethod<AnyAnimal.mosquito* a1, AnyAnimal.worm* a2>() {
+  MultimethodMosquitoWorm(a1->mosquito, a2->worm);
+}
+// Обработчик специализации для отношения  комар - комар
+void Multimethod<AnyAnimal.mosquito* a1, AnyAnimal.mosquito* a2>() {
+  MultimethodMosquitoMosquito(a1->mosquito, a2->mosquito);
+}
+

@@ -1,23 +1,27 @@
 # set minimum cmake version
 cmake_minimum_required(VERSION 3.20 FATAL_ERROR)
-project(animals)               # Название проекта
 
 # SET(CMAKE_C_COMPILER ppclang)
-SET(CMAKE_C_COMPILER ppchibicc)
+set(CMAKE_C_COMPILER ppchibicc CACHE FILEPATH "Компилятор C")
 
-set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type is Debug" FORCE)
+project(animals)               # Название проекта
+
+# set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type is Debug" FORCE)
+set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type is Release" FORCE)
 
 set(BUILD_DIR "${CMAKE_BINARY_DIR}")
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${BUILD_DIR}/../bin")
 
 # Установка переменной со списком исходников
-set(SOURCE_FILES
+set(HEADER_FILES
     # headers
     animals.pph
     swimming-dog.pph
     diving.pph
+)
 
-    #sources
+set(SOURCE_FILES
+   #sources
     animals.ppc
     swimming-dog.ppc
     diving.ppc
@@ -33,3 +37,7 @@ set_source_files_properties(
 )
 
 add_executable(animals ${SOURCE_FILES})
+
+# Основной режим компиляции: LLVM с уровнем O2.
+target_compile_options(animals PRIVATE --backend=llvm -O2)
+target_link_options(animals PRIVATE --backend=llvm)
