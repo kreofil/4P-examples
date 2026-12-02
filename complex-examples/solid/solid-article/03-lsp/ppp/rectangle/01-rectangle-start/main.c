@@ -1,13 +1,9 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// typedef struct Rectangle {
-//   int x, y;   // стороны прямоугольника
-// } Rectangle;
-
 typedef struct Rectangle {
   int x, y;   // стороны прямоугольника
-}<> Rectangle;
+} case {} Rectangle;
 
 void setX(Rectangle* r, int _x) {r->x = _x;}
 void setY(Rectangle* r, int _y) {r->y = _y;}

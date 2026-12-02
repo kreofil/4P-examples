@@ -14,6 +14,6 @@ Figure + { Triangle trian; };
 
 //------------------------------------------------------------------------------
 // Ввод треугольника из файла
-Input + {void trian;};
+Input + {trian};
 
 #endif // __figure_triangle__

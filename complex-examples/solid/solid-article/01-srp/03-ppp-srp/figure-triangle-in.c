@@ -13,7 +13,7 @@ void TriangleIn(Triangle *t, FILE* ifst);
 // Прототип обобщеннай функции ввода фигуры
 void FigureIn<Figure *f>(FILE* file) = 0;
 // Прототип обобщенной функции создания фигуры клонированием
-Figure* FigureCreateUseTag<Figure *pFig>(int k);
+Figure* FigureCreateUseTag<Figure *pFig>(int k) = 0;
 
 //------------------------------------------------------------------------------
 // Ввод треугольника как фигуры

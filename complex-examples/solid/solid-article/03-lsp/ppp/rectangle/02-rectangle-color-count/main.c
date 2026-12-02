@@ -40,7 +40,7 @@ double Perimeter<Rectangle* r>() {
 // Специализированный прямоугольник с цветом
 Rectangle + {int Color;};
 
-void setColor(struct Rectangle.Color* cr, int c) {
+void setColor(Rectangle.Color* cr, int c) {
   cr->Color = c;
 }
 
@@ -61,7 +61,7 @@ void ColorExpandedMethod(Rectangle.Color* cr) {
 // Специализированный прямоугольник со счетчиком
 Rectangle + {int Counter;};
 
-void setCounter(struct Rectangle.Counter* ct, int v) {
+void setCounter(Rectangle.Counter* ct, int v) {
   ct->Counter = v;
 }
 

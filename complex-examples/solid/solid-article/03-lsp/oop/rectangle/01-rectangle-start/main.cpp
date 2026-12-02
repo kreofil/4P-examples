@@ -30,7 +30,7 @@ public:
 // Клиентский код, использующий разработанное большое приложение
 int main(int argc, char* argv[]) {
   if(argc != 3) {
-    std::cout << "Incorrect command line. Use " << argv[0] << "X Y\n";
+    std::cout << "Incorrect command line. Use " << argv[0] << " X Y\n";
     return -1;
   }
   //----------------------------------------------------------------------------

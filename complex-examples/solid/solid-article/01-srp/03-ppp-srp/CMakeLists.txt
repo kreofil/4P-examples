@@ -13,7 +13,7 @@ set(BUILD_DIR "${CMAKE_BINARY_DIR}")
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${BUILD_DIR}/../bin")
 
 # Установка переменной со списком исходников
-set(SOURCE_FILES
+set(HEADER_FILES
     # headers
     figure.h
     rectangle.h
@@ -23,9 +23,10 @@ set(SOURCE_FILES
     container.h
     drawing-client.h
     geometry-client.h
+)
 
+set(SOURCE_FILES
     #sources
-    figure-in.c
     figures-input.c
     figure-rectangle-in.c
     figure-rectangle-out.c
@@ -56,8 +57,8 @@ set(SOURCE_FILES
 add_executable(srp ${SOURCE_FILES})
 
 # Основной режим компиляции: LLVM с уровнем O2.
-target_compile_options(01-start PRIVATE --backend=llvm -O2)
-target_link_options(01-start PRIVATE --backend=llvm)
+target_compile_options(srp PRIVATE --backend=llvm -O2)
+target_link_options(srp PRIVATE --backend=llvm)
 
 # Линкуем математическую библиотеку к нашему проекту
 target_link_libraries(srp PRIVATE m)

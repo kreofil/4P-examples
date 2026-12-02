@@ -11,7 +11,7 @@
 // #include "figure-triangle.h"
 
 void FigureIn<Figure *f>(FILE* file) = 0;
-Figure* FigureCreateUseTag<Figure *pFig>(int k);
+Figure* FigureCreateUseTag<Figure *pFig>(int k) = 0;
 
 //------------------------------------------------------------------------------
 // Ввод параметров одной из фигур из файла

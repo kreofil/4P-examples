@@ -13,7 +13,7 @@ void RectangleIn(Rectangle *r, FILE* ifst);
 // Прототип обобщенной функции ввода фигуры
 // void FigureIn<Figure *f>(FILE* file) = 0;
 // Прототип обобщенной функции создания фигуры клонированием
-Figure* FigureCreateUseInputTag<Input *pFig>(int k);
+// Figure* FigureCreateUseInputTag<Input *pFig>(int k);
 
 //------------------------------------------------------------------------------
 // Ввод прямоугольника как фигуры

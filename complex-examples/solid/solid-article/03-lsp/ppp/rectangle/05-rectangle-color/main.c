@@ -26,23 +26,23 @@ void BigMethod(Rectangle* r) {
 // Процедурный агрегат, включающий прямоугольник
 typedef struct ColoredRectangle {
   int color;
-} <Rectangle> ColoredRectangle;
+} case {Rectangle Rectangle;} ColoredRectangle;
 
-void setColor(struct ColoredRectangle.Rectangle* cr, int c) {
+void setColor(ColoredRectangle.Rectangle* cr, int c) {
   cr->color = c;
 }
 
-double Perimeter(struct ColoredRectangle.Rectangle* cr) {
-    return 2.0 * (cr->@x + cr->@y);
+double Perimeter(ColoredRectangle.Rectangle* cr) {
+    return 2.0 * (cr->Rectangle.x + cr->Rectangle.y);
   }
 
-void ColoredRectanglePrint(struct ColoredRectangle.Rectangle* cr) {
-    Print(&(cr->@));
+void ColoredRectanglePrint(ColoredRectangle.Rectangle* cr) {
+    Print(&(cr->Rectangle));
     printf("    Color = %d\n", cr->color);
 }
 
 // Метод, обеспечивающий поддержку дополнительной функциональности
-void ExpandedMethod(struct ColoredRectangle.Rectangle* cr) {
+void ExpandedMethod(ColoredRectangle.Rectangle* cr) {
   double result = Perimeter(cr) * 10.0;
   printf("Expanded result = %lf\n", result);
 }
@@ -53,14 +53,14 @@ int main(int argc, char* argv[]) {
     printf("Incorrect command line. Use %s X Y Color\n", argv[0]);
     return -1;
   }
-  struct ColoredRectangle.Rectangle cr;
-  setX(&(cr.@), atoi(argv[1]));
-  setY(&(cr.@), atoi(argv[2]));
+  ColoredRectangle.Rectangle cr;
+  setX(&(cr.Rectangle), atoi(argv[1]));
+  setY(&(cr.Rectangle), atoi(argv[2]));
   setColor(&cr, atoi(argv[3]));
   ColoredRectanglePrint(&cr);
 
   // Использование прежнего приложения
-  BigMethod(&(cr.@));
+  BigMethod(&(cr.Rectangle));
 
   // Подключение расширенных функций
   ExpandedMethod(&cr);
