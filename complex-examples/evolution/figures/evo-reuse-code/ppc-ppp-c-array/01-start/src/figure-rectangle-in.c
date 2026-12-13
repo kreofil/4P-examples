@@ -10,10 +10,6 @@
 //------------------------------------------------------------------------------
 // Прототип функции ввода прямоугольника
 void RectangleIn(Rectangle *r, FILE* ifst);
-// Прототип обобщенной функции ввода фигуры
-// void FigureIn<Figure *f>(FILE* file) = 0;
-// Прототип обобщенной функции создания фигуры клонированием
-// Figure* FigureCreateUseInputTag<Input *pFig>(int k);
 
 //------------------------------------------------------------------------------
 // Ввод прямоугольника как фигуры
@@ -25,7 +21,6 @@ void FigureIn<Figure.rect *f>(FILE* ifst) {
 // Создание прямоугольника как фигуры клонированием
 Figure* FigureCreateUseInputTag<Input.rect *pFig>(int k) {
   if(k == 1) {
-    // printf("k = %d: It is Rectangle\n", k);
     return create_spec(Figure.rect);
   } else {
     return NULL;

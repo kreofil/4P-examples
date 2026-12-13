@@ -9,9 +9,6 @@
 #include <stdio.h>
 #include "groups.pph"
 
-// Инфоромация о группе к которой пренадлежит животное
-// Животное передается в начале в качестве параметра
-// AnimalGroups* GetAnimalGroup<AnyAnimal* a>();
 
 //------------------------------------------------------------------------------
 // Вывод информации о группе, к которой принадлежит животное
@@ -47,24 +44,24 @@ void Group<AnyAnimal* a>() {
 // Обработчик группы для слона
 void Group<AnyAnimal.elephant* a>() {
     printf("Привет, я розовый слоненок. ");
-    struct AnimalGroups.MammalGroup g;
+    AnimalGroups.MammalGroup g;
     AnimalGroupInfo<&g>();
 }
 // Обработчик группы для собаки
 void Group<AnyAnimal.dog* a>() {
     printf("Я маленький щенок. ");
-    struct AnimalGroups.MammalGroup g;
+    AnimalGroups.MammalGroup g;
     AnimalGroupInfo<&g>();
 }
 // Обработчик группы для пингвина
 void Group<AnyAnimal.penguin* a>() {
     printf("Пингвин окошкам не товарищ. ");
-    struct AnimalGroups.BirdGroup g;
+    AnimalGroups.BirdGroup g;
     AnimalGroupInfo<&g>();
 }
 // Обработчик группы для червя
 void Group<AnyAnimal.worm* a>() {
     printf("Моя задача - строить тоннели. ");
-    struct AnimalGroups.WormGroup g;
+    AnimalGroups.WormGroup g;
     AnimalGroupInfo<&g>();
 }

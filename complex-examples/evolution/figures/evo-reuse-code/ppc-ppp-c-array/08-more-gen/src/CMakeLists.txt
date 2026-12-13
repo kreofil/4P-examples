@@ -28,7 +28,6 @@ set(SOURCE_FILES
     ../../01-start/src/container-constr.c
     ../../01-start/src/container-in.c
     ../../01-start/src/container-out.c
-    ../../03-new-func/src/figure-perimeter.c
     ../../03-new-func/src/figure-rectangle-perimeter.c
     ../../03-new-func/src/figure-triangle-perimeter.c
     ../../03-new-func/src/rectangle-perimeter.c

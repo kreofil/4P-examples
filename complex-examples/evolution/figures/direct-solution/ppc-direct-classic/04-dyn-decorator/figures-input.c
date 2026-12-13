@@ -30,7 +30,7 @@ Figure* FigureCreateAndIn(FILE* ifst)
         return NULL;
     }
     // Создание декоратора
-    struct Figure.decor *sd = create_spec(Figure.decor);
+    Figure.decor *sd = create_spec(Figure.decor);
     sd->decor.f = sp; // связывание с фигурой
     // sd->@f = sp; // связывание с фигурой
     FigureIn<(Figure*)sd>(ifst); // ввод декорированной фигуры

@@ -8,8 +8,9 @@
 //------------------------------------------------------------------------------
 // Обобщенная функция определяющая, является ли фигура прямоугольником
 _Bool isFigureRectangle(Figure * f) {
-  struct Figure.rect figRect;
-  if(spec_index_cmp(&figRect, f) >= 0) {
+  // struct Figure.rect figRect;
+  // if(spec_index_cmp(&figRect, f) >= 0) {
+  if(get_spec_var_index(f) == get_subtype_index(Figure.rect)) {
     return 1;
   }
   return 0;

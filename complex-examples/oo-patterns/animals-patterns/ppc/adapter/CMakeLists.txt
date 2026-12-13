@@ -12,7 +12,7 @@ set(BUILD_DIR "${CMAKE_BINARY_DIR}")
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${BUILD_DIR}/../bin")
 
 # Установка переменной со списком исходников
-set(SOURCE_FILES
+set(HEADER_FILES
     # headers
     figure.h
     circle.h
@@ -22,7 +22,9 @@ set(SOURCE_FILES
     triangle.h
     figure-triangle.h
     container.h
+)
 
+set(SOURCE_FILES
     #sources
     figure-in.c
     figures-input.c

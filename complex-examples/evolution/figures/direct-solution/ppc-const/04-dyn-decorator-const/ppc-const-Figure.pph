@@ -1,0 +1,17 @@
+#ifndef PPC_CONST_Figure_PPH
+#define PPC_CONST_Figure_PPH
+#include "rectangle.h"
+#include "triangle.h"
+struct Figure;
+typedef struct Figure Figure;
+typedef struct Decorator {
+    unsigned int color; // цвет фигуры
+    Figure* f; // указатель на подключаемую фигуру
+} Decorator;
+struct Figure {} case {
+
+ Decorator decor; 
+ Rectangle rect; 
+ Triangle trian; 
+} const;
+#endif

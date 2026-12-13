@@ -14,7 +14,7 @@ void TriangleIn(Triangle* t, FILE* ifst);
 
 //------------------------------------------------------------------------------
 // Обобщенная функция ввода фигуры с цветом
-// void ColoredIn<Color* f>(FILE* ifst) = 0; //{}
+void ColoredIn<Color* f>(FILE* ifst) = 0;
 // Обработчик специализации, осуществлющий ввод прямоугольника с цветом
 void ColoredIn<Color.rect* f>(FILE* ifst) {
     RectangleIn(&(f->rect), ifst);
@@ -38,9 +38,6 @@ void FigureIn<Figure.color* d>(FILE* ifst) {
 //------------------------------------------------------------------------------
 // Обобщенная функция создания декорируемой фигуры по признаку из файла
 Figure* CreateDecoratedFigure<Color* f>(int k) = 0;
-// {
-//     return NULL;
-// }
 
 // Обработчик специализации, создающий декорируемый прямоугольник
 Figure* CreateDecoratedFigure<Color.rect* f>(int k) {

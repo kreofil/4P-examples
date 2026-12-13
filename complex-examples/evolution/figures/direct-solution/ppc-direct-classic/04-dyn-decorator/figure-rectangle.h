@@ -10,8 +10,6 @@
 
 //------------------------------------------------------------------------------
 // Фигура - прямоугольник
-// Figure + case { rect: Rectangle; };
-// Figure + { Rectangle rect; };
-struct Figure + { struct Rectangle rect; };
+Figure + { Rectangle rect; };
 
 #endif // __figure_rectangle__

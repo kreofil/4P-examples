@@ -10,10 +10,10 @@
 // Прототип функции вычисления периметра прямоугольника
 double RectanglePerimeter(Rectangle *r);
 // Прототип обобщенной функции вычисления периметра
-double FigurePerimeter<Figure *f>(void); //= 0;
+double FigurePerimeter<Figure *f>() = 0;
 
 //------------------------------------------------------------------------------
 // Периметр прямоугольника как фигуры
-double FigurePerimeter<Figure.rect *f>(void) {
+double FigurePerimeter<Figure.rect *f>() {
   return RectanglePerimeter(&(f->rect));
 }

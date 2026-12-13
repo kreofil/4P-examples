@@ -18,3 +18,7 @@ set(SOURCE_FILES
     )
 
 add_executable(conway-life ${SOURCE_FILES})
+
+# Основной режим компиляции: LLVM с уровнем O2.
+target_compile_options(conway-life PRIVATE --backend=llvm -O2)
+target_link_options(conway-life PRIVATE --backend=llvm)

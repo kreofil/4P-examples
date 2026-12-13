@@ -218,7 +218,7 @@ void clear_snake_on_table() {
 
 //------------------------------------------------------------------------------
 // Полиморфные функции,определяющие вариант для рисования головы
-void DirectionHead<Direction* d>() = 0;
+void DirectionHead<Direction* d>() {} //= 0;
 void DirectionHead<Direction.Left* d>() {
   a[coordinates_x[1]][coordinates_y[1]] = '<';
 }

@@ -25,9 +25,9 @@ SpeakingAnimal + {Mosquito* mosquito;};
 
 //------------------------------------------------------------------------------
 // Появление группы насекомых
-typedef struct InsectGroup {} case{} InsectGroup;
+typedef struct InsectGroup {} enum {} InsectGroup;
 // Включение в нее комара
-InsectGroup + {void mosquito;};
+InsectGroup + {mosquito};
 // Включение насекомых в общую группу
 AnimalGroups + {InsectGroup InsectGroup;};
 

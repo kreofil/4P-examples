@@ -11,14 +11,10 @@
 typedef struct Rectangle {int x, y;} Rectangle;
 typedef struct Triangle {int a, b, c;} Triangle;
 
-// typedef struct Figure {} case {
-//   Triangle t;
-//   Rectangle r;
-// } Figure;
-
 typedef struct Figure {} case {} Figure;
 Figure + {Triangle t;};
 Figure + {Rectangle r;};
+// Figure + {point; one, two, three; four; five;};
 
 int main() {
   Figure f;
@@ -28,7 +24,7 @@ int main() {
   printf("Triangle(%d,%d,%d)\n", t.t.a, t.t.b, t.t.c);
   printf("Rectangle(%d,%d)\n", r.r.x, r.r.y);
 
-  // А это косяки. Они отработаны и работают корректно.
+  // А это косяки. Они отработаны и определяются корректно.
   // t = r;
   // r = t;
   // f = r;    // Здесь вывод вообще невозможен

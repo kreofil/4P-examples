@@ -10,10 +10,6 @@
 //------------------------------------------------------------------------------
 // Прототип функции ввода треугольника
 void TriangleIn(Triangle *t, FILE* ifst);
-// Прототип обобщеннай функции ввода фигуры
-// void FigureIn<Figure *f>(FILE* file) = 0;
-// Прототип обобщенной функции создания фигуры клонированием
-// Figure* FigureCreateUseInputTag<Input *pFig>(int k);
 
 //------------------------------------------------------------------------------
 // Ввод треугольника как фигуры
@@ -25,7 +21,6 @@ void FigureIn<Figure.trian *f>(FILE* ifst) {
 // Создание треугольника как фигуры клонированием
 Figure* FigureCreateUseInputTag<Input.trian *pFig>(int k) {
   if(k == 2) {
-    // printf("k = %d: It is Triangle\n", k);
     return create_spec(Figure.trian);
   } else {
     return NULL;

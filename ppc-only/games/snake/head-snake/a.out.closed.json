@@ -1,0 +1,68 @@
+{
+  "schema": "ppchibicc.closed-program.v1",
+  "entry": "main",
+  "target": "x86_64-pc-linux-gnu",
+  "datalayout": "e-m:e-p270:32:32-p271:32:32-p272:64:64-i64:64-f80:128-n8:16:32:64-S128",
+  "inputs": [
+    {
+      "path": "/tmp/chibicc-closed-iTTXgk/0.ll",
+      "source": "snake.c",
+      "sha256": "89175fef8b56347d71769d8b6f71cfacfd91e324c9ed1f26532efeecd9a75824"
+    }
+  ],
+  "external_c": {
+    "functions": [],
+    "data": []
+  },
+  "selected_families": [],
+  "optimization_applied": false,
+  "program_completeness": "explicit-input-set",
+  "manifest_sha256": "34ce1845e8451060bb913156091b956d48ef3b1104efed80a4dc90a3b926c995",
+  "output_sha256": "007cc68e0cd7d72c08d6604683d5b42274b65fcdf0387b700f86d33e99f4ff5c",
+  "llvm_major": 23,
+  "functions": [],
+  "audit": {
+    "removed_runtime": [],
+    "sealed_handlers": [],
+    "external_runtime_symbols": [
+      "abort",
+      "calloc",
+      "dprintf",
+      "exit",
+      "fgetc",
+      "free",
+      "memset",
+      "printf",
+      "rand",
+      "select",
+      "srand",
+      "stdin",
+      "system",
+      "tcgetattr",
+      "tcsetattr",
+      "time",
+      "usleep"
+    ],
+    "external_c_symbols": {
+      "functions": [],
+      "data": []
+    }
+  },
+  "unselected_families": [
+    {
+      "name": "DirectionHead",
+      "status": "excluded",
+      "issues": []
+    },
+    {
+      "name": "KeyReaction",
+      "status": "excluded",
+      "issues": []
+    },
+    {
+      "name": "NextHeadCoord",
+      "status": "excluded",
+      "issues": []
+    }
+  ]
+}

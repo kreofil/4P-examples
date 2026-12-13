@@ -1,0 +1,10 @@
+#ifndef PPC_CONST_Figure_PPH
+#define PPC_CONST_Figure_PPH
+#include "rectangle.h"
+#include "triangle.h"
+struct Figure {} case {
+
+ struct Rectangle rect; 
+ Triangle trian; 
+} const;
+#endif
