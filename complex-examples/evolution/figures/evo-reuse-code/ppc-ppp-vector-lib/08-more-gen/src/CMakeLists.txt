@@ -1,13 +1,11 @@
 # set minimum cmake version
-cmake_minimum_required(VERSION 3.20 FATAL_ERROR)
-# SET(CMAKE_C_COMPILER ppclang)
-set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type is Debug" FORCE)
+cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
 
-# set(BUILD_DIR "${CMAKE_BINARY_DIR}")
-# set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${BUILD_DIR}/../bin")
+# set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type is Debug" FORCE)
+set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type is Release" FORCE)
 
 # Установка переменной со списком исходников
-set(SOURCE_FILES
+set(HEADER_FILES
     # headers
     ../../01-start/src/figure.h
     ../../01-start/src/rectangle.h
@@ -16,7 +14,9 @@ set(SOURCE_FILES
     ../../01-start/src/figure-triangle.h
     ../../01-start/src/container.h
     new-generalization.h
+)
 
+set(SOURCE_FILES
     #sources
     ../../01-start/src/figure-in.c
     ../../01-start/src/figures-input.c
@@ -43,6 +43,10 @@ set(SOURCE_FILES
 )
 
 add_executable(08-more-gen ${SOURCE_FILES})
+
+# Основной режим компиляции: LLVM с уровнем O2.
+target_compile_options(08-more-gen PRIVATE --backend=llvm -O2)
+target_link_options(08-more-gen PRIVATE --backend=llvm)
 
 # Линковка программы с библиотекой body
 target_link_libraries(08-more-gen

@@ -9,6 +9,6 @@
 
 //------------------------------------------------------------------------------
 // Обобщающая функция для вывода параметров фигуры
-void FigureOut<Figure *f>(FILE* file) {
+void FigureOut<Figure.void *f>(FILE* file) {
   printf("Incorrect function call for FigureOut\n");
 } //= 0;

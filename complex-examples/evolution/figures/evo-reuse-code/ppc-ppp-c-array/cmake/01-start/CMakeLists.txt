@@ -1,8 +1,8 @@
 # set minimum cmake version
 cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
 
-set(CMAKE_C_COMPILER ppchibicc CACHE FILEPATH "Компилятор C")
 # project name and language
+set(CMAKE_C_COMPILER ppchibicc CACHE FILEPATH "Компилятор C")
 project(01-start)
 
 set(CMAKE_C_STANDARD 17)

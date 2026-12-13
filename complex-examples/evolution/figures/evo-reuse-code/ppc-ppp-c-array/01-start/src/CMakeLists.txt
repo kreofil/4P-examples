@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
 set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type is Release" FORCE)
 
 # Установка переменной со списком исходников
-set(SOURCE_FILES
+set(HEADER_FILES
     # headers
     figure.h
     rectangle.h
@@ -13,7 +13,9 @@ set(SOURCE_FILES
     triangle.h
     figure-triangle.h
     container.h
+)
 
+set(SOURCE_FILES
     #sources
     figure-in.c
     figures-input.c

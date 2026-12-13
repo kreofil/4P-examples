@@ -5,8 +5,12 @@
 //==============================================================================
 
 #include <stdio.h>
+#include <stdlib.h>
 #include "figure.h"
 
 //------------------------------------------------------------------------------
 // Обобщающая функция для ввода параметров фигуры
-void FigureIn<Figure *f>(FILE* file) {}//= 0;
+void FigureIn<Figure.void *f>(FILE* file) {
+  printf("Error: Attempt to input empty figure");
+  exit(13);
+};

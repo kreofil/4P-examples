@@ -1,9 +1,11 @@
 # set minimum cmake version
 cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
-set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type is Debug" FORCE)
+
+# set(CMAKE_BUILD_TYPE Debug CACHE STRING "Build type is Debug" FORCE)
+set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type is Release" FORCE)
 
 # Установка переменной со списком исходников
-set(SOURCE_FILES
+set(HEADER_FILES
     # headers
     figure.h
     rectangle.h
@@ -11,7 +13,9 @@ set(SOURCE_FILES
     triangle.h
     figure-triangle.h
     container.h
+)
 
+set(SOURCE_FILES
     #sources
     figure-in.c
     figures-input.c
@@ -31,6 +35,10 @@ set(SOURCE_FILES
 )
 
 add_executable(01-start ${SOURCE_FILES})
+
+# Основной режим компиляции: LLVM с уровнем O2.
+target_compile_options(01-start PRIVATE --backend=llvm -O2)
+target_link_options(01-start PRIVATE --backend=llvm)
 
 # Линковка программы с библиотекой body
 target_link_libraries(01-start
